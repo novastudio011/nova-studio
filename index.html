@@ -85,6 +85,28 @@ header img.logo3d{box-shadow:0 0 70px #1e90ff88}
 .posts img{width:100%;display:block;aspect-ratio:3/4;object-fit:cover}
 .posts figcaption{padding:10px 12px;font-size:14px;color:var(--mut)}
 .sub2{text-align:center;font-size:20px;margin:36px 0 14px;color:#cfe6ff}
+.sys{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:10px}
+.sys-card{border:1px solid var(--line);border-radius:18px;padding:24px;background:linear-gradient(180deg,var(--bg2),#030a18);text-align:center;transition:transform .25s,box-shadow .3s,border-color .25s}
+.sys-card:hover{transform:translateY(-6px);border-color:var(--blue);box-shadow:0 12px 40px #1e90ff33}
+.sys-badge{display:inline-block;background:linear-gradient(135deg,#1e90ff,#33d6ff);color:#01101f;font-weight:800;border-radius:12px;padding:8px 22px;font-size:18px;letter-spacing:2px;margin-bottom:12px}
+.sys-card b{display:block;color:var(--cyan);font-size:19px;margin-bottom:8px}
+.sys-card p{color:var(--mut);font-size:15px}
+.sys-tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 14px;font-size:13px;color:var(--mut);margin-top:12px}
+.sys-feat{display:grid;grid-template-columns:1fr 1fr;gap:7px 20px;list-style:none;padding:0;margin:16px 0 0;text-align:right}
+.sys-feat li{color:var(--mut);font-size:15px;position:relative;padding-inline-start:24px}
+.sys-feat li:before{content:"✔";position:absolute;inset-inline-start:0;color:var(--cyan);font-size:13px}
+.sys-feat li b{color:#eaf4ff;font-weight:600}
+@media(max-width:760px){.sys-feat{grid-template-columns:1fr}}
+.sys-brand{text-align:center;color:var(--mut);font-size:15px;margin:-8px 0 16px}
+.sys-brand b{color:var(--cyan);font-weight:600}
+
+.sys-promo{width:100%;border-radius:14px;border:1px solid var(--line);margin:14px 0 0;cursor:zoom-in;display:block}
+.sys-shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}
+.sys-shots img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line);cursor:zoom-in;display:block;transition:transform .2s,border-color .2s}
+.sys-shots img:hover{transform:translateY(-3px);border-color:var(--blue)}
+
+
+
 #lb{position:fixed;inset:0;background:#000d;z-index:50;display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
 #lb.on{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 0 60px #1e90ff55}
 </style>
@@ -124,6 +146,30 @@ header img.logo3d{box-shadow:0 0 70px #1e90ff88}
 <figure data-lb="media/p2.jpg"><img loading="lazy" src="media/p2.jpg" alt="منتجك حلو... بس إعلانه بيبيع؟"><figcaption>منتجك حلو... بس إعلانه بيبيع؟<br><small>إعلان تجريبي من شغلنا</small></figcaption></figure>
 <figure data-lb="media/p3.jpg"><img loading="lazy" src="media/p3.jpg" alt="نحوّل منتجك لإعلان يوقف الـ Scroll"><figcaption>نحوّل منتجك لإعلان يوقف الـ Scroll<br><small>إعلان تجريبي من شغلنا</small></figcaption></figure>
 <figure data-lb="media/p4.jpg"><img loading="lazy" src="media/p4.jpg" alt="جاهز تشوف منتجك بشكل مختلف؟"><figcaption>جاهز تشوف منتجك بشكل مختلف؟<br><small>إعلان تجريبي من شغلنا</small></figcaption></figure>
+</div>
+<h3 class="sub2">أنظمة من تطويرنا</h3>
+<p class="sys-brand"><b>وكالة السعودي للبرمجيات</b> - إحدى علامات NOVA STUDIO، متخصصة في تصميم الأنظمة</p>
+<div class="sys">
+<div class="sys-card"><span class="sys-badge">X GYM</span><b>نظام إدارة جيم متكامل</b><p>برنامج سطح مكتب من تطويرنا، بيدير الجيم كله من مكان واحد:</p>
+<img class="sys-promo" loading="lazy" src="media/xgym-promo.png" data-lb="media/xgym-promo.png" alt="X GYM - نظام إدارة جيم متكامل من تطوير NOVA STUDIO">
+<div class="sys-shots">
+<img loading="lazy" src="media/xgym-1.png" data-lb="media/xgym-1.png" alt="لوحة التحكم الرئيسية">
+<img loading="lazy" src="media/xgym-2.png" data-lb="media/xgym-2.png" alt="شاشة بيع اشتراك جديد">
+<img loading="lazy" src="media/xgym-3.png" data-lb="media/xgym-3.png" alt="إدارة الأعضاء والاشتراكات">
+<img loading="lazy" src="media/xgym-4.png" data-lb="media/xgym-4.png" alt="شاشة التقارير">
+<img loading="lazy" src="media/xgym-5.png" data-lb="media/xgym-5.png" alt="معاينة الإيصال قبل الطباعة">
+</div>
+<ul class="sys-feat">
+<li>اشتراكات وباقات الأعضاء وتجديداتها</li>
+<li>كروت دخول بـ QR لكل عضو</li>
+<li>قايمة اشتراكات قربت تخلص مع زرار تجديد</li>
+<li>إرسال واتساب مباشر من البرنامج</li>
+<li>معاينة الإيصالات والتقارير وحفظها PDF</li>
+<li>خصومات وعروض بتحكم المدير</li>
+<li>نسخة احتياطية تلقائية</li>
+<li>واجهة مريحة على الشاشات الصغيرة</li>
+</ul>
+<span class="sys-tag">برنامج ويندوز</span></div>
 </div>
 </div></section>
 <section id="packages"><div class="wrap">
@@ -225,3 +271,4 @@ document.querySelectorAll("[data-lb]").forEach(function(f){f.onclick=function(){
 lb.onclick=function(){lb.classList.remove("on")};addEventListener("keydown",function(e){if(e.key==="Escape")lb.classList.remove("on")})})();
 </script>
 </body></html>
+
